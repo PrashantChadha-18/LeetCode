@@ -107,6 +107,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 | [0007-reverse-integer](https://github.com/PrashantChadha-18/LeetCode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/PrashantChadha-18/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/PrashantChadha-18/LeetCode/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/PrashantChadha-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrashantChadha-18/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/PrashantChadha-18/LeetCode/tree/master/0189-rotate-array) |
 | [0445-add-two-numbers-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0445-add-two-numbers-ii) |
@@ -137,6 +138,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/PrashantChadha-18/LeetCode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/PrashantChadha-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0509-fibonacci-number](https://github.com/PrashantChadha-18/LeetCode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/PrashantChadha-18/LeetCode/tree/master/0877-stone-game) |
@@ -439,5 +441,6 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/PrashantChadha-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/PrashantChadha-18/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
