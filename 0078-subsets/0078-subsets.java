@@ -14,6 +14,5 @@ class Solution {
             solve(i+1,nums,temp,ans);
             temp.remove(temp.size()-1);
         }
-
     }
 }
