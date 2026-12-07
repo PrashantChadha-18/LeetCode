@@ -3,11 +3,11 @@ class Solution {
         List<List<Integer>> ans=new ArrayList<>();
         List<Integer> temp=new ArrayList<>();
         Arrays.sort(nums);
-        boolean[] flag=new boolean[nums.length];
-        solve(nums,flag,temp,ans);
+        boolean[] visited=new boolean[nums.length];
+        solve(nums,visited,temp,ans);
         return ans;
     }
-    public void solve(int[] nums,boolean[] flag,List<Integer> temp,List<List<Integer>> ans)
+    public void solve(int[] nums,boolean[] visited,List<Integer> temp,List<List<Integer>> ans)
     {
         if(temp.size()==nums.length)
         {
@@ -16,17 +16,17 @@ class Solution {
         }
         for(int i=0;i<nums.length;i++)
         {
-            if(i>0 && nums[i]==nums[i-1] && !flag[i-1])
+            if(i>0 && nums[i]==nums[i-1] && !visited[i-1])
             {
                 continue;
             }
-            if(!flag[i])
+            if(!visited[i])
             {
                 temp.add(nums[i]);
-                flag[i]=true;
-                solve(nums,flag,temp,ans);
+                visited[i]=true;
+                solve(nums,visited,temp,ans);
                 temp.remove(temp.size()-1);
-                flag[i]=false;
+                visited[i]=false;
             }
         }
     }
