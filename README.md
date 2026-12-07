@@ -47,6 +47,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 | [0037-sudoku-solver](https://github.com/PrashantChadha-18/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/PrashantChadha-18/LeetCode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/PrashantChadha-18/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/PrashantChadha-18/LeetCode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/PrashantChadha-18/LeetCode/tree/master/0055-jump-game) |
@@ -250,6 +251,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/PrashantChadha-18/LeetCode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/PrashantChadha-18/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/PrashantChadha-18/LeetCode/tree/master/0169-majority-element) |
@@ -427,6 +429,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 | [0037-sudoku-solver](https://github.com/PrashantChadha-18/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/PrashantChadha-18/LeetCode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/PrashantChadha-18/LeetCode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/PrashantChadha-18/LeetCode/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
