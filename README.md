@@ -146,6 +146,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 | [0509-fibonacci-number](https://github.com/PrashantChadha-18/LeetCode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/PrashantChadha-18/LeetCode/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/PrashantChadha-18/LeetCode/tree/master/1025-divisor-game) |
+| [1143-longest-common-subsequence](https://github.com/PrashantChadha-18/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Greedy
 |  |
 | ------- |
@@ -165,6 +166,7 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 | [0844-backspace-string-compare](https://github.com/PrashantChadha-18/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PrashantChadha-18/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/PrashantChadha-18/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1143-longest-common-subsequence](https://github.com/PrashantChadha-18/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1392-longest-happy-prefix](https://github.com/PrashantChadha-18/LeetCode/tree/master/1392-longest-happy-prefix) |
 | [1528-shuffle-string](https://github.com/PrashantChadha-18/LeetCode/tree/master/1528-shuffle-string) |
 | [1544-make-the-string-great](https://github.com/PrashantChadha-18/LeetCode/tree/master/1544-make-the-string-great) |
@@ -448,4 +450,8 @@ My accepted LeetCode solutions in Java with automatic GitHub sync using LeetHub.
 | ------- |
 | [0070-climbing-stairs](https://github.com/PrashantChadha-18/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/PrashantChadha-18/LeetCode/tree/master/0509-fibonacci-number) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/PrashantChadha-18/LeetCode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
